@@ -14,19 +14,29 @@ class TugasKuliah {
   final bool selesai;
 
   TugasKuliah copyWith({bool? selesai}) => TugasKuliah(
-        id: id,
-        judul: judul,
-        mataKuliah: mataKuliah,
-        tenggat: tenggat,
-        selesai: selesai ?? this.selesai,
-      );
+    id: id,
+    judul: judul,
+    mataKuliah: mataKuliah,
+    tenggat: tenggat,
+    selesai: selesai ?? this.selesai,
+  );
 }
 
 extension FormatTanggal on DateTime {
   String get tanggalIndonesia {
     const bulan = [
-      'Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun',
-      'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des',
+      'Jan',
+      'Feb',
+      'Mar',
+      'Apr',
+      'Mei',
+      'Jun',
+      'Jul',
+      'Agu',
+      'Sep',
+      'Okt',
+      'Nov',
+      'Des',
     ];
     return '$day ${bulan[month - 1]} $year';
   }
